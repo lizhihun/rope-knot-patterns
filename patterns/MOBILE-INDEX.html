@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>绳编花样库 - 手机阅读版</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6; 
+            color: #333;
+            background: #f5f5f5;
+            padding: 10px;
+        }
+        .container { max-width: 100%; margin: 0 auto; }
+        h1 { 
+            font-size: 1.5em; 
+            margin-bottom: 15px; 
+            color: #2c3e50;
+            text-align: center;
+        }
+        h2 { 
+            font-size: 1.2em; 
+            margin: 20px 0 10px; 
+            color: #34495e;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+        h3 { 
+            font-size: 1.1em; 
+            margin: 15px 0 8px; 
+            color: #7f8c8d;
+        }
+        .card { 
+            background: white; 
+            border-radius: 8px; 
+            padding: 15px; 
+            margin-bottom: 15px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .pattern-list { list-style: none; }
+        .pattern-list li { 
+            padding: 10px; 
+            margin: 5px 0; 
+            background: #ecf0f1; 
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+        }
+        .pattern-list li a { 
+            color: #2c3e50; 
+            text-decoration: none;
+            display: block;
+        }
+        .difficulty { 
+            display: inline-block;
+            margin-left: 8px;
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        .click-count { 
+            display: inline-block;
+            margin-left: 8px;
+            color: #27ae60;
+            font-size: 0.9em;
+        }
+        .category-badge {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.8em;
+            margin-right: 5px;
+            color: white;
+        }
+        .badge-flower { background: #e91e63; }
+        .badge-animal { background: #ff9800; }
+        .badge-geometric { background: #9c27b0; }
+        .badge-basic { background: #2196f3; }
+        .badge-bracelet { background: #4caf50; }
+        .search-box {
+            width: 100%;
+            padding: 12px;
+            font-size: 1em;
+            border: 2px solid #3498db;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .filter-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+        .filter-btn {
+            padding: 8px 12px;
+            border: none;
+            border-radius: 20px;
+            background: #ecf0f1;
+            color: #2c3e50;
+            cursor: pointer;
+            font-size: 0.9em;
+            transition: all 0.3s;
+        }
+        .filter-btn.active {
+            background: #3498db;
+            color: white;
+        }
+        .stats {
+            text-align: center;
+            padding: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .stats-number { font-size: 2em; font-weight: bold; }
+        @media (max-width: 480px) {
+            body { padding: 5px; }
+            h1 { font-size: 1.3em; }
+            .card { padding: 12px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧵 绳编花样库</h1>
+        
+        <div class="stats">
+            <div class="stats-number">30+</div>
+            <div>精选花样教程</div>
+        </div>
+
+        <input type="text" class="search-box" id="searchBox" placeholder="搜索花样名称...">
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">全部</button>
+            <button class="filter-btn" data-filter="basic">基础结法</button>
+            <button class="filter-btn" data-filter="bracelet">手链</button>
+            <button class="filter-btn" data-filter="flower">花卉</button>
+            <button class="filter-btn" data-filter="animal">动物</button>
+            <button class="filter-btn" data-filter="geometric">几何</button>
+        </div>
+
+        <div class="card">
+            <h2>📚 基础结法</h2>
+            <ul class="pattern-list" data-category="basic">
+                <li><a href="basic-knots/square-knot-bidirectional.md">双向平结 <span class="difficulty">⭐</span></a></li>
+                <li><a href="basic-knots/snake-knot.md">蛇结 <span class="difficulty">⭐</span></a></li>
+                <li><a href="basic-knots/vajra-knot.md">金刚结 <span class="difficulty">⭐⭐</span></a></li>
+                <li><a href="basic-knots/diagonal-knot-right.md">右斜卷结 <span class="difficulty">⭐</span></a></li>
+                <li><a href="basic-knots/coin-knot.md">双钱结 <span class="difficulty">⭐⭐</span></a></li>
+                <li><a href="basic-knots/button-knot.md">纽扣结 <span class="difficulty">⭐⭐</span></a></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>💎 手链款式</h2>
+            <ul class="pattern-list" data-category="bracelet">
+                <li><a href="bracelets/square-knot-two-tone.md">双色平结手链 <span class="difficulty">⭐</span> <span class="click-count">330万</span></a></li>
+                <li><a href="bracelets/rainbow-bracelet.md">彩虹手链 <span class="difficulty">⭐</span> <span class="click-count">86万</span></a></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🌸 花卉主题</h2>
+            <ul class="pattern-list" data-category="flower">
+                <li><a href="flowers/peach-blossom.md">桃花手绳 <span class="difficulty">⭐⭐</span></a></li>
+                <li><a href="flowers/jasmine.md">茉莉花手绳 <span class="difficulty">⭐⭐</span></a></li>
+                <li><a href="flowers/lilac.md">白丁香花手绳 <span class="difficulty">⭐⭐</span></a></li>
+                <li><a href="flowers/lotus.md">小莲花手链 <span class="difficulty">⭐⭐⭐</span> <span class="click-count">86万</span></a></li>
+                <li><a href="flowers/lotus-pod.md">莲蓬手绳 <span class="difficulty">⭐⭐</span></a></li>
+                <li><a href="flowers/osmanthus.md">桂花手绳 <span class="difficulty">⭐⭐</span></a></li>
+                <li><a href="flowers/plum-blossom.md">梅花手绳 <span class="difficulty">⭐⭐⭐</span> <span class="click-count">27万</span></a></li>
+                <li><a href="flowers/camellia.md">山茶花手绳 <span class="difficulty">⭐⭐⭐</span></a></li>
+                <li><a href="flowers/peony.md">牡丹花手绳 <span class="difficulty">⭐⭐⭐</span></a></li>
+                <li><a href="flowers/hibiscus.md">木槿花手绳 <span class="difficulty">⭐⭐⭐</span></a></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🦋 动物造型</h2>
+            <ul class="pattern-list" data-category="animal">
+                <li><a href="animals/butterfly.md">蝴蝶结手绳 <span class="difficulty">⭐⭐⭐</span></a></li>
+                <li><a href="animals/dragonfly.md">蜻蜓手绳 <span class="difficulty">⭐⭐⭐</span></a></li>
+                <li><a href="animals/fish.md">小鱼手绳 <span class="difficulty">⭐⭐</span></a></li>
+                <li><a href="animals/lion-dance.md">小狮子手绳 <span class="difficulty">⭐⭐⭐</span></a></li>
+                <li><a href="animals/fox.md">假面狐狸手绳 <span class="difficulty">⭐⭐⭐</span> <span class="click-count">550万</span></a></li>
+                <li><a href="animals/turtle.md">乌龟挂件 <span class="difficulty">⭐⭐⭐</span></a></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🔷 几何图案</h2>
+            <ul class="pattern-list" data-category="geometric">
+                <li><a href="geometric/stripe.md">条纹手链 <span class="difficulty">⭐</span></a></li>
+                <li><a href="geometric/chevron.md">V字形手链 <span class="difficulty">⭐⭐</span></a></li>
+                <li><a href="geometric/zigzag.md">Z字形手链 <span class="difficulty">⭐⭐</span></a></li>
+ 
