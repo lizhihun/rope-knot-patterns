@@ -1,0 +1,8 @@
+source,target,type,weight
+n1,n2,knows,0.8
+n2,n3,colleague,0.9
+n1,n4,works_at,1.0
+n3,n5,works_at,1.0
+n2,n2,self_loop,0.5
+n6,n7,dangling_source,0.3
+n1,n2,knows,0.8

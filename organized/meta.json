@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-12-30T20:30:34.571464",
+  "node_count": 6,
+  "edge_count": 6,
+  "source_files": {
+    "nodes": [
+      "sample_nodes.csv"
+    ],
+    "edges": [
+      "sample_edges.csv"
+    ]
+  }
+}
